@@ -1,0 +1,12 @@
+{
+  "name": "travel-desk-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "devDependencies": {
+    "google-auth-library": "^9.15.1",
+    "vercel": "^33.0.0"
+  }
+}
